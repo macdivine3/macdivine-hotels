@@ -19,6 +19,7 @@ const navLinks = [
 
 interface NavigationProps {
   sectionRefs: {
+    [key: string]: React.RefObject<HTMLElement | null>;
   };
   data?: any;
 }
